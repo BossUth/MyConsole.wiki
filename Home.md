@@ -1,11 +1,10 @@
-Wiki Home Page: Student Name
-Student ID: 21900000
-[Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
+Wiki Home Page: Student Name Uthman Uthman-Nureni
+Student ID: 22139014
 
-Course: BSc Cyber Security
-A paragraph of your interests in computing and why you enrolled in your course
+Course: BSc Computer and Web Development
+A paragraph about your interests in computing and why you enrolled in your course
 
-CO453 Lesson : Mon 10:00 Derek
+CO453 Lesson: Friday: 13:00 Derek
 [App01: Distance Converter](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)
 [App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)
 [App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)
