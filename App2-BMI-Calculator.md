@@ -14,3 +14,7 @@ More than 35.0 - Severly Obese
 
 In the first image it said i was clasified as underweight.
 Whilst in the second image i clasified as overweight.
+
+Evaluation
+
+I would like to be able to run it in a different place where it was not connected to the distance converter i want to be able to run it by it self.
