@@ -10,7 +10,7 @@ From 30.1 to 35.0 - Moderately Obese
 More than 35.0 - Severly Obese
 
 ![image](https://user-images.githubusercontent.com/112574060/224125819-ddfa4c13-2ec3-4741-81c1-856be3aee96e.png)
-![image](https://user-images.githubusercontent.com/112574060/224127144-ed9bcf43-b04f-4e42-a366-93a737a4c1ab.png)
+![image](https://user-images.githubusercontent.com/112574060/224125819-ddfa4c13-2ec3-4741-81c1-856be3aee96e.png)
 
 In the first image it said i was clasified as underweight.
 Whilst in the second image i clasified as overweight.
