@@ -70,12 +70,24 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | 10560  | yes |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | yes |
+| 03 | Miles to Metres | metres = 2.0 | 3218.68 | 3218.68 | yes |
+| 04 | Metres to Miles | metres = 3218.68 | 2.0 | 2.0 | yes |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | yes |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0  | yes |
+
+![blackbox1](https://user-images.githubusercontent.com/112574060/224363257-4ca7bf0a-e149-46a3-a8ea-dc4688b8cc95.png)
+
+![blackbox2](https://user-images.githubusercontent.com/112574060/224363301-4c8ce000-a885-4376-a42a-366a392994f8.png)
+
+![blackbox3](https://user-images.githubusercontent.com/112574060/224363338-4eede2b4-30b1-4987-9b55-d5fabb75e2c9.png)
+
+![blackbox4](https://user-images.githubusercontent.com/112574060/224363360-bef20420-281f-4bfd-8735-5ff697d1c429.png)
+
+![blackbox5](https://user-images.githubusercontent.com/112574060/224363414-3d6cc32a-993e-4956-b2f9-4fb295972a80.png)
+
+![blackbox6](https://user-images.githubusercontent.com/112574060/224363458-4f6b0824-086a-4c25-9ae0-d395babccaef.png)
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
