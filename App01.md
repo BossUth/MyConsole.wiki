@@ -41,17 +41,22 @@ Only one of the the following features is required to achieve an outstanding app
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
+
 ![2023-03-10_14-52-45](https://user-images.githubusercontent.com/112574060/224356561-7da921b5-5e78-4f59-a0eb-46e6dc10449b.png)
 
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
+
+![screenshot4](https://user-images.githubusercontent.com/112574060/224358667-e6fa6623-45ba-4e2b-b616-375c9c07e2d5.png)
+
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
+
 ![screenshot2](https://user-images.githubusercontent.com/112574060/224356134-c1439343-891f-4539-8cd7-7d116217143d.png)
 
 ## Feature Testing
