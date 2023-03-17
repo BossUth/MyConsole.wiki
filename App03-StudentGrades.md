@@ -46,6 +46,12 @@ to be inserted by the student
 Testing
 Console Screen Shot
 Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names
+![studentgrade0](https://user-images.githubusercontent.com/112574060/225914793-51877bae-aa70-49c2-a6cc-1405ce8ef162.png)
+![studentgrade1](https://user-images.githubusercontent.com/112574060/225914833-cd829354-4494-4b47-99d5-b433a4c679be.png)
+![student2](https://user-images.githubusercontent.com/112574060/225914887-f0cb2a8a-cd37-4c36-b8e9-7073ca5c0996.png)
+![student3](https://user-images.githubusercontent.com/112574060/225914912-400bb95c-b9f3-4b26-8ad4-ffcec6286d9a.png)
+![student4](https://user-images.githubusercontent.com/112574060/225914931-63abeb2f-7480-43d9-839f-9422a12bb372.png)
+![student5](https://user-images.githubusercontent.com/112574060/225915058-39573c6d-f585-477f-bb4f-9e100e95ec8b.png)
 
 App03
 
