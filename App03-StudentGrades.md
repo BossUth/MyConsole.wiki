@@ -38,7 +38,8 @@ UML: Use Case Diagram
 to be inserted by the student
 
 UML: Class Diagram
-to be inserted by the student
+
+![classdisign](https://user-images.githubusercontent.com/112574060/225927129-64e9bbda-0055-4e61-a3bb-db88cbd04391.png)
 
 #Testing
 Console Screen Shot
@@ -55,7 +56,6 @@ App03
 #Results of Unit Testing
 ##Unit testing screen shot to be inserted by the student
 
-![classdisign](https://user-images.githubusercontent.com/112574060/225927129-64e9bbda-0055-4e61-a3bb-db88cbd04391.png)
 
 
 #Evaluation
