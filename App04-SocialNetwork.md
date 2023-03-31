@@ -47,7 +47,29 @@ Class Diagram
 ##Testing
 Just add a screen shot of the 9 features listed
 
+![metwork1](https://user-images.githubusercontent.com/112574060/229075639-10aa5ea8-f544-4e14-9bf5-001562ffa451.png)
+
+![message](https://user-images.githubusercontent.com/112574060/229076878-b8b7b56a-c51c-4633-ba90-b2453d5e5ed2.png)
+
+![addphoto](https://user-images.githubusercontent.com/112574060/229075860-9874f391-7ec7-4f80-9126-15fed9b082e3.png)
+
+![displayall](https://user-images.githubusercontent.com/112574060/229075993-f937f230-d161-44b4-8332-f74017081dfd.png)
+
+![displayauthor](https://user-images.githubusercontent.com/112574060/229076269-aeee9664-f9e0-44b6-98f7-0368ce5164ca.png)
+
+![postremoval](https://user-images.githubusercontent.com/112574060/229076339-efd4cf87-a706-43e1-8369-6ce203a17b6c.png)
+
+![like](https://user-images.githubusercontent.com/112574060/229076382-128d027a-b421-4d90-ad9b-86d247109d66.png)
+
+![unlike](https://user-images.githubusercontent.com/112574060/229076426-d9659558-65de-4bdf-b90d-757d434c6241.png)
+
+![add comment](https://user-images.githubusercontent.com/112574060/229076468-191b0955-a675-49f7-b5fa-166a6d5e980f.png)
+
+
+
 ##Black Box Testing
+
+
 NONE
 
 ##Evaluation
