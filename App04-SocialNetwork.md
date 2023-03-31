@@ -75,8 +75,4 @@ NONE
 ##Evaluation
 The student should add five limitations or useful extensions that could be added to the application
 
-Improvement, Extension or limitation
-Improvement, Extension or limitation
-Improvement, Extension or limitation
-Improvement, Extension or limitation
-Improvement, Extension or limitation
+I need to learn how to add Class designs
