@@ -5,21 +5,24 @@ The student must remove these general features and replace them with a specific 
 
 The game must be based on an Object-Oriented approach using at least three classes and containing the following basic general features. You can use other languages such as Java or Python.
 
+
+
 Basic Features
-The player can move a character around the screen to accomplish some objective.
-Other moving objects/characters will try to stop the player accomplishing their objective.
-As the player proceeds their score can be increased by certain acts.
-As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
-There should be graphical setting or background for the game.
+1 The player can move a character around the screen to accomplish some objective.
+2 Other moving objects/characters will try to stop the player accomplishing their objective.
+3 As the player proceeds their score can be increased by certain acts.
+4 As the player proceeds their time/health/energy or some other attribute will be decreased by certain 
+  acts.
+5 There should be graphical setting or background for the game.
 Advanced Features
-The game contains fixed objects such as walls, trees, rocks.
-The game should contain collision detection between the player object and other objects
-Some of the moving characters are animated.
-The game contains projectiles
-The game can spawn enemies
+1 The game contains fixed objects such as walls, trees, rocks.
+2 The game should contain collision detection between the player object and other objects
+3 Some of the moving characters are animated.
+4 The game contains projectiles
+5 The game can spawn enemies
 Outstanding Features
-The game contains sound effects and music
-The game demonstrates outstanding game play
+6 The game contains sound effects and music
+7 The game demonstrates outstanding game play
 Game Analysis & Design
 Game Use Case Diagram
 This must include all the proposed features, your tutor must mark it in week 11 before coding starts
