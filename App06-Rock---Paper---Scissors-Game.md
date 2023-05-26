@@ -49,8 +49,19 @@ Game Class Diagram
 Sprites Inheritance: This must be reverse engineered after coding is completed
 
 Game Testing
-Example Finished Game
-Andrei's 3rd Game
+
+![Capture](https://github.com/BossUth/MyConsole/assets/112574060/3f3a8a98-3225-4279-b7af-8d1e987239ba)
+![Capture1](https://github.com/BossUth/MyConsole/assets/112574060/ba1112ab-9bf3-4b9d-932b-6ae6613cd6a1)
+![Capture3](https://github.com/BossUth/MyConsole/assets/112574060/ce41b934-b1e9-4ba1-8419-63e2324f26dd)
+![Capture4](https://github.com/BossUth/MyConsole/assets/112574060/b62286ba-cfde-4184-8d2d-d62d0ef6a684)
+![Capture5](https://github.com/BossUth/MyConsole/assets/112574060/7bc9e772-3962-4584-b19a-b9ec0d66ef66)
+![Capture6](https://github.com/BossUth/MyConsole/assets/112574060/ae2e42ed-6d07-4d0a-80d3-e447651d2dff)
+![Capture7](https://github.com/BossUth/MyConsole/assets/112574060/562764ac-3e15-4260-acb1-d841b3678b27)
+![Capture8](https://github.com/BossUth/MyConsole/assets/112574060/199f0b73-f629-41a9-865f-caa57321c9ee)
+![Capture9](https://github.com/BossUth/MyConsole/assets/112574060/9b9ce25e-7c3c-4ad4-910d-8b5a894edac8)
+![Capture10](https://github.com/BossUth/MyConsole/assets/112574060/5a4f63b7-b7f2-436a-8fd1-7f50cbae4629)
+![Capture11](https://github.com/BossUth/MyConsole/assets/112574060/0dce683d-e3f0-4cf7-a24e-52f83401cf0d)
+![Capture12](https://github.com/BossUth/MyConsole/assets/112574060/b2f5ecdb-ad34-4473-ae83-b7ed729ac10a)
 
 Screen Shots
 *At least 4 screen shots Game start, middle and end A live demonstration or video of winning the game A live demonstration or video example of loosing the game
