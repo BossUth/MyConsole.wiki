@@ -59,14 +59,14 @@ if the human gets 2points then the human wins
 if they both get one point each the game will end in a draw.
 
 Game Features
-1 The player can enter their name
-2 the player can enter number of rounds
-3 the player can enter there choice of rock paper or scissors
-4 the computer will randomly chose rock paper or scissors
-5 the computer will score that round
-6 the player has to press one to go to the next round
-7 the computer will display the running total score
-8 the computer will show the images of all 8 features.  
+1. The player can enter their name
+2. the player can enter number of rounds
+3. the player can enter there choice of rock paper or scissors
+4. the computer will randomly chose rock paper or scissors
+5. the computer will score that round
+6. the player has to press one to go to the next round
+7. the computer will display the running total score
+8. the computer will show the images of all 8 features.  
 
 Evaluation
 The student should add five limitations or useful extensions that could be added to the application
