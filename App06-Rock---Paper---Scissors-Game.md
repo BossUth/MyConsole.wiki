@@ -1,18 +1,3 @@
-This app will a create a simple 2D game similar to PacMan where the player moves a character around the screen eating, picking up or shooting some item, whilst other actors (objects that also move around) hinder or get in the way of the player's character completing their mission.
-
-The app can be developed using C# and [MonoGame](https://www.monogame.net/) for any suitable platform such as Mobile Phone, Tablet, Games Console or Desktop using IOS, Android, Windows, Linux, PS4, XBox. This video [The Best Games Made with MonoGame](https://www.youtube.com/watch?v=0S8pixXWqD0&ab_channel=AskGamedev) is a good introduction to the history of MonoGame.
-
-If you are working on a Mac with IOS please watch the first 7 minutes of [Getting Started with MonoGame using Visual Studio for Mac](https://www.youtube.com/watch?v=Hxo9A0-qcVo&ab_channel=TheDarksideofMonoGame)
-
-[Please watch the following YouTube Video Series over the Easter Break](https://github.com/BNU-CO453/ConsoleApps15/wiki/Introduction-to-MonoGame)
-
-Take a copy if this wiki page and come back from Easter with a selected game outline including a general description of the game and a list of specific features that match the original user requirements.
-
-You can start the game from scratch with a new MonogGame project (see the videos for week 9) or take a copy of this
-[App05 MonoGame Template created by Derek and Andrei by clicking on the Use this Template Button](https://github.com/BNU-CO453/App05MonoGame) or
-[App05 MonoGame Template for Mac IOS](https://github.com/BNU-CO453/MacApp05Game)
-[Blank MonoGame using OpenGL for Mac and Windows](https://github.com/BNU-CO453/MonoGameOpenGL.git)
-
 MonoGame
 
 General Game Requirements
@@ -63,8 +48,12 @@ Game Testing
 ![Capture11](https://github.com/BossUth/MyConsole/assets/112574060/0dce683d-e3f0-4cf7-a24e-52f83401cf0d)
 ![Capture12](https://github.com/BossUth/MyConsole/assets/112574060/b2f5ecdb-ad34-4473-ae83-b7ed729ac10a)
 
-Screen Shots
-*At least 4 screen shots Game start, middle and end A live demonstration or video of winning the game A live demonstration or video example of loosing the game
+Description
+this game is a game of Rock Paper Scissors the game. how to play the game.
+It is played with a human person and a computer the human comes first they would have to pick from the three choices
+Then the computer randomly picks if the computer gets 2 points then the computer wins.
+if the human gets 2points then the human wins
+if they both get one point each the game will end in a draw.
 
 Evaluation
 The student should add five limitations or useful extensions that could be added to the application
